@@ -1,3 +1,3 @@
 # Tickets
 
-Small ticket shop.
+Small ticket shop. Opens at 9.
